@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pepe Bonanza</title>
+  <style>
+    body{
+      margin:0;
+      background:#0f172a;
+      color:white;
+      font-family:Arial;
+      text-align:center;
+    }
+
+    h1{
+      margin-top:15px;
+    }
+
+    #pepe{
+      font-size:120px;
+      margin-top:80px;
+      cursor:pointer;
+      user-select:none;
+      transition:0.1s;
+    }
+
+    #pepe:active{
+      transform:scale(0.9);
+    }
+
+    #score{
+      font-size:40px;
+      margin-top:20px;
+    }
+
+    button{
+      padding:10px 25px;
+      font-size:20px;
+      border:none;
+      border-radius:10px;
+      background:#22c55e;
+      color:black;
+      cursor:pointer;
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🐸 Pepe Bonanza</h1>
+  <p>Tıkla kazan!</p>
+
+  <div id="score">Score: 0</div>
+
+  <div id="pepe" onclick="tapPepe()">🐸</div>
+
+  <button onclick="reset()">Reset</button>
+
+  <script>
+    let score = 0;
+
+    function tapPepe(){
+      score++;
+      document.getElementById("score").innerText = "Score: " + score;
+    }
+
+    function reset(){
+      score = 0;
+      document.getElementById("score").innerText = "Score: " + score;
+    }
+  </script>
+
+</body>
+</html>
